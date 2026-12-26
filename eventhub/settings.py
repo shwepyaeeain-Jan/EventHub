@@ -2,8 +2,8 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-# Keep your original secret key here.
-SECRET_KEY = 'PASTE_YOUR_ORIGINAL_SECRET_KEY_HERE'
+# Keep your original secret key here
+SECRET_KEY = 'YOUR_ACTUAL_ORIGINAL_SECRET_KEY'
 
 DEBUG = True
 
@@ -21,6 +21,7 @@ INSTALLED_APPS = [
 
 	# Third-party apps
 	'rest_framework',
+	'django_filters',
 
 	# Local apps
 	'events',
